@@ -6,6 +6,9 @@
     <meta name="description" content="Aarambha Senior Care, Physio and Rehab in JP Nagar, Bengaluru offering senior care home, rehabilitation, physiotherapy, nursing, doctor visits and home care services.">
     <title>Aarambha Senior Care | Physio | Rehab</title>
     <link rel="preload" as="image" href="assets/images/building.jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
@@ -32,19 +35,16 @@
         <div class="hero-copy reveal">
           <p class="eyebrow">Compassionate Care. Complete Recovery.</p>
           <h1>
-    <span>Aarambha</span>
-    <span class="small-text">Senior Care | Physio | Rehab</span>
-</h1>
+            <span class="small-text">Senior Care | Physio | Rehab</span>
+            <span>Aarambha</span>
+          </h1>
+          <hr>
           <p class="hero-lede">A comfortable senior care home and rehabilitation centre in JP Nagar, Bengaluru, supporting recovery, mobility and daily well-being with attentive clinical care.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#consultation">Schedule Consultation</a>
             <a class="btn btn-secondary" href="https://wa.me/919986382106?text=Hello%20Aarambha%2C%20I%20would%20like%20to%20enquire%20about%20senior%20care%20and%20rehab%20services." target="_blank" rel="noopener">WhatsApp Enquiry</a>
           </div>
-          <div class="trust-strip" aria-label="Care highlights">
-            <span>24/7 nursing care</span>
-            <span>Physiotherapy centre</span>
-            <span>Home care support</span>
-          </div>
+          <p class="trust-strip" aria-label="Care highlights">· 24/7 Nursing Care · Physiotherapy · Home Care</p>
         </div>
         <div class="hero-media reveal">
           <img src="assets/images/building.jpeg" alt="Aarambha care centre building in JP Nagar Bengaluru">
@@ -63,33 +63,37 @@
         <div class="carousel-shell">
           <div class="swipe-cue" aria-hidden="true">Swipe to explore</div>
         <div class="service-grid carousel-track" id="services" tabindex="0" aria-label="Aarambha service cards">
-          <article class="service-card reveal">
+          <article class="service-card reveal" data-reveal-delay="0">
             <span class="icon-pill" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-7-10.2A4.8 4.8 0 0 1 12 6.6a4.8 4.8 0 0 1 7 4.2C19 16.4 12 21 12 21Z"/><path d="M12 9v6M9 12h6"/></svg>
             </span>
             <h3>Senior Care Home</h3>
             <p>Comfortable accommodations, meals, housekeeping and assistance with daily activities in a caring residential environment.</p>
+            <span class="card-arrow" aria-hidden="true">→</span>
           </article>
-          <article class="service-card reveal">
+          <article class="service-card reveal" data-reveal-delay="100">
             <span class="icon-pill" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M4 16c2.4-5.7 5.6-5.7 8 0s5.6 5.7 8 0"/><path d="M4 8h4M16 8h4M12 4v16"/></svg>
             </span>
             <h3>Rehabilitation & Physiotherapy</h3>
             <p>Personalized therapy programs for strength, balance, mobility, stroke recovery, surgery recovery and pain management.</p>
+            <span class="card-arrow" aria-hidden="true">→</span>
           </article>
-          <article class="service-card reveal">
+          <article class="service-card reveal" data-reveal-delay="200">
             <span class="icon-pill" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M12 7v5l3 2"/><path d="M4.9 4.9A10 10 0 1 1 4 17.8"/><path d="M4 5v5h5"/></svg>
             </span>
             <h3>Nursing Care & Doctor Visits</h3>
             <p>Continuous nursing support with coordinated doctor visits, medication assistance and diagnostics support.</p>
+            <span class="card-arrow" aria-hidden="true">→</span>
           </article>
-          <article class="service-card reveal">
+          <article class="service-card reveal" data-reveal-delay="300">
             <span class="icon-pill" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10.5V20h14v-9.5"/><path d="M9 20v-6h6v6"/></svg>
             </span>
             <h3>Home Care Services</h3>
             <p>Professional care and support brought to your loved one's home, including nursing, daily assistance and recovery guidance.</p>
+            <span class="card-arrow" aria-hidden="true">→</span>
           </article>
         </div>
         </div>
@@ -120,7 +124,7 @@
         <div class="carousel-shell">
           <div class="swipe-cue" aria-hidden="true">Swipe care programs</div>
         <div class="rehab-layout carousel-track" tabindex="0" aria-label="Rehabilitation program cards">
-          <article class="feature-card reveal">
+          <article class="feature-card reveal" data-reveal-delay="0">
             <img src="assets/images/equipments.jpeg" alt="Physiotherapy and rehabilitation equipment at Aarambha">
             <div>
               <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 16V8M18 16V8M3 12h18M8 6h8M8 18h8"/></svg></span>
@@ -128,7 +132,7 @@
               <p>Rebuild and recover with tailored plans after surgery, injury or reduced mobility.</p>
             </div>
           </article>
-          <article class="feature-card pink reveal">
+          <article class="feature-card pink reveal" data-reveal-delay="100">
             <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 3 5 14h7l-1 7 8-11h-7l1-7Z"/></svg></span>
             <h3>Sports Injury Rehabilitation</h3>
             <p>Structured rehab solutions for sports injuries, pain management and mobility strengthening.</p>
@@ -138,12 +142,12 @@
               <li>Pain management programs</li>
             </ul>
           </article>
-          <article class="feature-card blue reveal">
+          <article class="feature-card blue reveal" data-reveal-delay="200">
             <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4a4 4 0 0 0-4 4v8a4 4 0 0 0 4 4"/><path d="M15 4a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4"/><path d="M9 8h6M9 12h6M9 16h6"/></svg></span>
             <h3>Neuro Rehabilitation</h3>
             <p>Expert treatment and personalized care for neurological conditions, helping improve function and quality of life.</p>
           </article>
-          <article class="feature-card reveal">
+          <article class="feature-card reveal" data-reveal-delay="300">
             <img src="assets/images/Private-room.jpeg" alt="Private senior care room with comfortable beds">
             <div>
               <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 11V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v5"/><path d="M4 11h16v9H4z"/><path d="M8 11V8h8v3"/></svg></span>
@@ -163,15 +167,15 @@
         <div class="carousel-shell">
           <div class="swipe-cue" aria-hidden="true">Swipe facility photos</div>
         <div class="gallery carousel-track" tabindex="0" aria-label="Facility photo cards">
-          <figure class="reveal">
+          <figure class="reveal" data-reveal-delay="0">
             <img src="assets/images/Private-room.jpeg" alt="Private room at Aarambha">
             <figcaption>Private and shared accommodation</figcaption>
           </figure>
-          <figure class="reveal">
+          <figure class="reveal" data-reveal-delay="100">
             <img src="assets/images/Common-room.jpeg" alt="Common care room at Aarambha">
             <figcaption>Clean, accessible care rooms</figcaption>
           </figure>
-          <figure class="reveal">
+          <figure class="reveal" data-reveal-delay="200">
             <img src="assets/images/equipments.jpeg" alt="Physiotherapy centre equipment">
             <figcaption>Physiotherapy and rehab equipment</figcaption>
           </figure>
@@ -241,6 +245,7 @@
       <img src="assets/images/logo.webp" alt="Aarambha Senior Care Physio Rehab">
       <p>Compassionate Care. Complete Recovery.</p>
       <p>#407, 10th Main, 1st Cross, JP Nagar 4th Phase, Dollars Colony, Bengaluru - 560 078.</p>
+      <p style="font-size: 0.78rem; color: var(--muted);">© 2025 Aarambha Senior Care. All rights reserved.</p>
     </footer>
 
     <a class="whatsapp-float" href="https://wa.me/919986382106?text=Hello%20Aarambha%2C%20I%20would%20like%20to%20enquire%20about%20your%20care%20services." target="_blank" rel="noopener" aria-label="Chat with Aarambha on WhatsApp">

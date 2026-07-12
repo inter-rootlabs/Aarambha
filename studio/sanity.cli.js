@@ -6,4 +6,5 @@ export default defineCliConfig({
     projectId: 'g5v9jgiv',
     dataset: 'production',
   },
+  studioHost: 'aarambha-admin',
 })

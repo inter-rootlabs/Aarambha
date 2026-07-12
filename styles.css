@@ -64,6 +64,7 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 120px;
   font-size: 16px;
+  overflow-x: hidden;
 }
 
 body {
@@ -731,7 +732,7 @@ h4 {
 }
 
 .stat-number {
-  font-family: var(--font-heading);
+  font-family: var(--font-body);
   font-size: clamp(2rem, 4vw, 3rem);
   font-weight: 700;
   color: var(--cta-primary);
@@ -2850,6 +2851,11 @@ h4 {
 
   .step-line {
     width: 24px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
   }
 }
 

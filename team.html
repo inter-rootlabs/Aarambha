@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Meet the team at Aarambha — qualified doctors, physiotherapists, nurses, and caregivers dedicated to compassionate rehabilitation and senior care.">
+    <title>Our Team — Aarambha</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="emergency-strip" role="alert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></svg> 24/7 Emergency: <a href="tel:+918123627676">+91 81236 27676</a></div>
+    <header class="site-header" data-header><div class="header-inner"><a class="brand" href="index.html"><img src="assets/images/logo.webp" alt="Aarambha" width="150" height="60"></a><nav class="main-nav" data-nav><a href="index.html">Home</a><a href="about.html">About</a><div class="nav-dropdown"><a href="services.html" class="nav-dropdown-trigger">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></a><div class="nav-dropdown-menu"><a href="services-ortho.html"><span class="dropdown-icon"><svg viewBox="0 0 24 24"><path d="M6 16V8M18 16V8M3 12h18"/></svg></span>Ortho Care</a><a href="services-neuro.html"><span class="dropdown-icon"><svg viewBox="0 0 24 24"><path d="M9 4a4 4 0 0 0-4 4v8a4 4 0 0 0 4 4"/><path d="M15 4a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4"/></svg></span>Neuro Rehab</a><a href="services-senior.html"><span class="dropdown-icon"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-7-10.2A4.8 4.8 0 0 1 12 6.6a4.8 4.8 0 0 1 7 4.2C19 16.4 12 21 12 21Z"/></svg></span>Senior Care</a><a href="services-homecare.html"><span class="dropdown-icon"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10.5V20h14v-9.5"/></svg></span>Home Care</a></div></div><a href="team.html" class="active">Team</a><a href="stories.html">Stories</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav><div class="header-actions"><a class="btn btn-primary btn-sm" href="appointment.html">Book Appointment</a></div><button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle><span></span><span></span><span></span></button></div></header>
+
+    <main id="main-content">
+      <section class="page-hero"><div class="container"><nav class="breadcrumbs"><a href="index.html">Home</a> <span>/</span> <span>Our Team</span></nav><p class="eyebrow">The People Behind Our Care</p><h1>Our Team</h1><p>Meet the dedicated professionals who make compassionate care possible at Aarambha every day.</p></div></section>
+
+      <section class="section-pad"><div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter team members">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="doctor">Doctors</button>
+          <button class="filter-btn" data-filter="physio">Physiotherapists</button>
+          <button class="filter-btn" data-filter="caregiver">Caregivers</button>
+          <button class="filter-btn" data-filter="admin">Admin</button>
+        </div>
+
+        <!-- CMS-powered team members (hidden until Sanity loads) -->
+        <div class="team-grid" id="sanity-team-container" style="display:none;"></div>
+        <!-- Static fallback (shown when no CMS content) -->
+        <div class="team-grid" id="team-fallback">
+          <div class="cms-empty-state" style="grid-column: 1 / -1;">
+            <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <p>Team members will appear here once added via the CMS.</p>
+          </div>
+        </div>
+      </div></section>
+
+      <section class="section-pad section-alt"><div class="container"><div class="cta-banner reveal"><h2>Want to Join Our Team?</h2><p>We're always looking for compassionate healthcare professionals who share our mission.</p><a class="btn btn-white" href="contact.html">Get in Touch</a></div></div></section>
+    </main>
+
+    <footer class="site-footer"><div class="footer-grid"><div class="footer-brand"><img src="assets/images/logo.webp" alt="Aarambha" width="140" height="56"><p>Compassionate Care. Complete Care. Recovery.</p></div><div class="footer-col"><h4>Services</h4><div class="footer-links"><a href="services-ortho.html">Ortho Care & Physio</a><a href="services-neuro.html">Neuro Rehabilitation</a><a href="services-senior.html">Senior Care Home</a><a href="services-homecare.html">Home Care Services</a></div></div><div class="footer-col"><h4>Quick Links</h4><div class="footer-links"><a href="about.html">About Us</a><a href="team.html">Our Team</a><a href="appointment.html">Book Appointment</a><a href="contact.html">Contact</a></div></div><div class="footer-col"><h4>Contact</h4><div class="footer-contact-item"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></svg><div><a href="tel:+918123627676">+91 81236 27676</a></div></div></div></div><div class="footer-bottom"><p>© 2025 Aarambha Senior Care. All rights reserved.</p></div></footer>
+    <a class="whatsapp-float" href="https://wa.me/919986382106" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M19.1 4.9A9.8 9.8 0 0 0 3.6 16.6L2.4 21.5l5-1.2A9.8 9.8 0 0 0 19.1 4.9Zm-7.3 14.2a7.2 7.2 0 0 1-3.7-1l-.3-.2-2.2.5.5-2.1-.2-.4a7.1 7.1 0 1 1 5.9 3.2Z"/><path d="M15.8 13.6c-.2-.1-1.3-.7-1.5-.7s-.4-.1-.5.1l-.7.8c-.1.2-.3.2-.5.1a5.9 5.9 0 0 1-2.9-2.5c-.2-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.7-1.6c-.2-.4-.4-.3-.5-.3h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6a8.3 8.3 0 0 0 3.2 3.1c1.9.8 2.3.7 2.8.6.4-.1 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1l-.7-.4Z"/></svg></a>
+    <button class="scroll-top" data-scroll-top aria-label="Scroll to top"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
+    <script src="sanity-client.js"></script>
+    <script src="script.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        if (window.AarambhaCMS && window.AarambhaCMS.isSanityConfigured()) {
+          window.AarambhaCMS.initTeamPage();
+        }
+      });
+    </script>
+  </body>
+</html>

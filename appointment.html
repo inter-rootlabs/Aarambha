@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Book an appointment at Aarambha — schedule a consultation for senior care, physiotherapy, neuro rehabilitation, or home care services in Bengaluru.">
+    <title>Book Appointment — Aarambha</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="emergency-strip" role="alert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></svg> 24/7 Emergency: <a href="tel:+918123627676">+91 81236 27676</a></div>
+    <header class="site-header" data-header><div class="header-inner"><a class="brand" href="index.html"><img src="assets/images/logo.webp" alt="Aarambha" width="150" height="60"></a><nav class="main-nav" data-nav><a href="index.html">Home</a><a href="about.html">About</a><div class="nav-dropdown"><a href="services.html" class="nav-dropdown-trigger">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></a><div class="nav-dropdown-menu"><a href="services-ortho.html"><span class="dropdown-icon"><svg viewBox="0 0 24 24"><path d="M6 16V8M18 16V8M3 12h18"/></svg></span>Ortho Care</a><a href="services-neuro.html"><span class="dropdown-icon"><svg viewBox="0 0 24 24"><path d="M9 4a4 4 0 0 0-4 4v8a4 4 0 0 0 4 4"/><path d="M15 4a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4"/></svg></span>Neuro Rehab</a><a href="services-senior.html"><span class="dropdown-icon"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-7-10.2A4.8 4.8 0 0 1 12 6.6a4.8 4.8 0 0 1 7 4.2C19 16.4 12 21 12 21Z"/></svg></span>Senior Care</a><a href="services-homecare.html"><span class="dropdown-icon"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10.5V20h14v-9.5"/></svg></span>Home Care</a></div></div><a href="team.html">Team</a><a href="stories.html">Stories</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav><div class="header-actions"><a class="btn btn-primary btn-sm" href="appointment.html">Book Appointment</a></div><button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle><span></span><span></span><span></span></button></div></header>
+
+    <main id="main-content">
+      <section class="page-hero"><div class="container"><nav class="breadcrumbs"><a href="index.html">Home</a> <span>/</span> <span>Book Appointment</span></nav><p class="eyebrow">Schedule a Visit</p><h1>Book an Appointment</h1><p>Share your details and our care team will help schedule your consultation at a convenient time.</p></div></section>
+
+      <section class="section-pad"><div class="container">
+        <div class="appointment-layout">
+          <!-- Form -->
+          <div>
+            <!-- Step Progress -->
+            <div class="step-progress">
+              <div class="step-indicator"><span class="step-circle active">1</span><span class="step-line"></span><span class="step-circle">2</span><span class="step-line"></span><span class="step-circle">3</span><span class="step-line"></span><span class="step-circle">4</span></div>
+            </div>
+
+            <form data-appointment-form>
+              <!-- Step 1: Patient Type & Personal Info -->
+              <div class="form-step active">
+                <h3 style="margin-bottom:24px;">Patient Information</h3>
+                <div class="form-group">
+                  <label class="form-label">Patient Type</label>
+                  <div style="display:flex;gap:16px;margin-top:8px;">
+                    <label style="display:flex;align-items:center;gap:8px;cursor:pointer;font-size:0.92rem;"><input type="radio" name="patient_type" value="New" checked> New Patient</label>
+                    <label style="display:flex;align-items:center;gap:8px;cursor:pointer;font-size:0.92rem;"><input type="radio" name="patient_type" value="Returning"> Returning Patient</label>
+                  </div>
+                </div>
+                <div class="form-group"><label class="form-label" for="apt-name">Full Name *</label><input class="form-input" type="text" id="apt-name" name="name" placeholder="Patient's full name" required><span class="form-error">Please enter the patient's name.</span></div>
+                <div class="form-group"><label class="form-label" for="apt-phone">Phone Number *</label><input class="form-input" type="tel" id="apt-phone" name="phone" placeholder="+91 XXXXX XXXXX" required><span class="form-error">Please enter a valid phone number.</span></div>
+                <div class="form-group"><label class="form-label" for="apt-email">Email (Optional)</label><input class="form-input" type="email" id="apt-email" name="email" placeholder="email@example.com"></div>
+                <button type="button" class="btn btn-primary" data-step-next style="margin-top:12px;">Continue</button>
+              </div>
+
+              <!-- Step 2: Service Selection -->
+              <div class="form-step">
+                <h3 style="margin-bottom:24px;">Select Service</h3>
+                <div class="form-group"><label class="form-label" for="apt-service">Service Required *</label>
+                  <select class="form-select" id="apt-service" name="service" required>
+                    <option value="">Choose a service</option>
+                    <option>Ortho Care & Physiotherapy</option>
+                    <option>Neuro Rehabilitation</option>
+                    <option>Senior Care Home — Residential</option>
+                    <option>Senior Care Home — Outpatient</option>
+                    <option>Home Care Services</option>
+                    <option>Post-Surgery Recovery</option>
+                    <option>General Consultation</option>
+                  </select>
+                  <span class="form-error">Please select a service.</span>
+                </div>
+                <div class="form-group"><label class="form-label" for="apt-doctor">Doctor/Therapist Preference (Optional)</label>
+                  <select class="form-select" id="apt-doctor" name="doctor_preference">
+                    <option value="">No preference</option>
+                    <option>Dr. Meera Rao (General Physician)</option>
+                    <option>Dr. Suresh Babu (Orthopaedic)</option>
+                    <option>Arun Kumar (Physiotherapist)</option>
+                    <option>Divya Nair (Neuro Physio)</option>
+                  </select>
+                </div>
+                <div style="display:flex;gap:12px;margin-top:12px;">
+                  <button type="button" class="btn btn-secondary" data-step-prev>Back</button>
+                  <button type="button" class="btn btn-primary" data-step-next>Continue</button>
+                </div>
+              </div>
+
+              <!-- Step 3: Date & Time -->
+              <div class="form-step">
+                <h3 style="margin-bottom:24px;">Preferred Schedule</h3>
+                <div class="form-group"><label class="form-label" for="apt-date">Preferred Date *</label><input class="form-input" type="date" id="apt-date" name="preferred_date" required><span class="form-error">Please select a date.</span></div>
+                <div class="form-group"><label class="form-label" for="apt-time">Preferred Time</label>
+                  <select class="form-select" id="apt-time" name="preferred_time">
+                    <option value="">Any time</option>
+                    <option>9:00 AM — 10:00 AM</option>
+                    <option>10:00 AM — 11:00 AM</option>
+                    <option>11:00 AM — 12:00 PM</option>
+                    <option>2:00 PM — 3:00 PM</option>
+                    <option>3:00 PM — 4:00 PM</option>
+                    <option>4:00 PM — 5:00 PM</option>
+                  </select>
+                </div>
+                <div class="form-group"><label class="form-label" for="apt-summary">Brief Medical Summary (Optional)</label><textarea class="form-textarea" id="apt-summary" name="medical_summary" placeholder="Briefly describe the condition, previous treatments, or any concerns..."></textarea></div>
+                <div style="display:flex;gap:12px;margin-top:12px;">
+                  <button type="button" class="btn btn-secondary" data-step-prev>Back</button>
+                  <button type="submit" class="btn btn-primary">Submit via WhatsApp</button>
+                </div>
+              </div>
+
+              <!-- Step 4: Confirmation -->
+              <div class="form-step">
+                <div style="text-align:center;padding:40px 0;">
+                  <div style="width:72px;height:72px;margin:0 auto 20px;background:var(--lavender-light);border-radius:50%;display:flex;align-items:center;justify-content:center;">
+                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="var(--success-green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  </div>
+                  <h2>Appointment Request Sent!</h2>
+                  <p style="color:var(--text-muted);margin-top:12px;max-width:50ch;margin-inline:auto;">Your request has been sent to our care team via WhatsApp. We'll confirm your appointment within 2-4 hours during business hours.</p>
+                  <div style="margin-top:24px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+                    <a class="btn btn-primary" href="index.html">Back to Home</a>
+                    <a class="btn btn-secondary" href="tel:+918123627676">Call Now</a>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- Sidebar -->
+          <aside class="appointment-sidebar">
+            <h3>Need Help?</h3>
+            <div class="sidebar-info-item">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+              <div><h4>Call Us</h4><p>+91 81236 27676</p></div>
+            </div>
+            <div class="sidebar-info-item">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div><h4>Business Hours</h4><p>Mon–Sat: 9 AM – 6 PM<br>Sunday: Emergency only</p></div>
+            </div>
+            <div class="sidebar-info-item">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div><h4>Visit Us</h4><p>#407, 10th Main, JP Nagar 4th Phase, Bengaluru</p></div>
+            </div>
+            <div class="sidebar-info-item" style="border-bottom:none;">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2Z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <div><h4>Email</h4><p>aarambhaseniorcare@gmail.com</p></div>
+            </div>
+            <div style="margin-top:20px;padding-top:20px;border-top:1px solid rgba(201,179,227,0.15);">
+              <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:12px;">Prefer to book directly?</p>
+              <a class="btn btn-primary btn-sm" href="https://wa.me/919986382106?text=Hello%20Aarambha%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" style="width:100%;">WhatsApp Us</a>
+            </div>
+          </aside>
+        </div>
+      </div></section>
+    </main>
+
+    <footer class="site-footer"><div class="footer-grid"><div class="footer-brand"><img src="assets/images/logo.webp" alt="Aarambha" width="140" height="56"><p>Compassionate Care. Complete Care. Recovery.</p></div><div class="footer-col"><h4>Services</h4><div class="footer-links"><a href="services-ortho.html">Ortho Care & Physio</a><a href="services-neuro.html">Neuro Rehabilitation</a><a href="services-senior.html">Senior Care Home</a><a href="services-homecare.html">Home Care Services</a></div></div><div class="footer-col"><h4>Quick Links</h4><div class="footer-links"><a href="about.html">About Us</a><a href="team.html">Our Team</a><a href="stories.html">Patient Stories</a><a href="contact.html">Contact</a></div></div><div class="footer-col"><h4>Contact</h4><div class="footer-contact-item"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></svg><div><a href="tel:+918123627676">+91 81236 27676</a></div></div></div></div><div class="footer-bottom"><p>© 2025 Aarambha Senior Care. All rights reserved.</p></div></footer>
+    <a class="whatsapp-float" href="https://wa.me/919986382106" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M19.1 4.9A9.8 9.8 0 0 0 3.6 16.6L2.4 21.5l5-1.2A9.8 9.8 0 0 0 19.1 4.9Zm-7.3 14.2a7.2 7.2 0 0 1-3.7-1l-.3-.2-2.2.5.5-2.1-.2-.4a7.1 7.1 0 1 1 5.9 3.2Z"/><path d="M15.8 13.6c-.2-.1-1.3-.7-1.5-.7s-.4-.1-.5.1l-.7.8c-.1.2-.3.2-.5.1a5.9 5.9 0 0 1-2.9-2.5c-.2-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.7-1.6c-.2-.4-.4-.3-.5-.3h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6a8.3 8.3 0 0 0 3.2 3.1c1.9.8 2.3.7 2.8.6.4-.1 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1l-.7-.4Z"/></svg></a>
+    <button class="scroll-top" data-scroll-top aria-label="Scroll to top"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
+    <script src="script.js"></script>
+  </body>
+</html>

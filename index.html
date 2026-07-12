@@ -3,258 +3,516 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Aarambha Senior Care, Physio and Rehab in JP Nagar, Bengaluru offering senior care home, rehabilitation, physiotherapy, nursing, doctor visits and home care services.">
-    <title>Aarambha Senior Care | Physio | Rehab</title>
-    <link rel="preload" as="image" href="assets/images/building.jpeg">
+    <meta name="description" content="Aarambha — Bengaluru's trusted senior care, physiotherapy, and rehabilitation centre in JP Nagar. Compassionate care, expert therapists, 24/7 nursing support for recovery and well-being.">
+    <meta name="keywords" content="senior care Bengaluru, physiotherapy JP Nagar, rehabilitation centre, ortho care, neuro rehab, home care services, elderly care, post-surgery recovery">
+    <meta property="og:title" content="Aarambha Senior Care | Physio | Rehab — Bengaluru">
+    <meta property="og:description" content="Compassionate Care. Complete Care. Recovery. Bengaluru's trusted rehabilitation centre for seniors, ortho care, and neuro recovery.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.aarambhacare.com">
+    <title>Aarambha — Senior Care | Physio | Rehab | Bengaluru</title>
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Preload hero image -->
+    <link rel="preload" as="image" href="assets/images/building.jpeg">
+
     <link rel="stylesheet" href="styles.css">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalClinic",
+      "name": "Aarambha Senior Care | Physio | Rehab",
+      "description": "Senior care, physiotherapy, and rehabilitation centre in JP Nagar, Bengaluru",
+      "url": "https://www.aarambhacare.com",
+      "telephone": "+918123627676",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#407, 10th Main, 1st Cross, JP Nagar 4th Phase, Dollars Colony",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560078",
+        "addressCountry": "IN"
+      },
+      "openingHours": "Mo-Su 00:00-23:59",
+      "medicalSpecialty": ["Physiotherapy", "Rehabilitation", "Geriatric Care", "Neurology"]
+    }
+    </script>
   </head>
   <body>
+    <!-- Skip to content -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Emergency Strip -->
+    <div class="emergency-strip" role="alert">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+      24/7 Emergency: <a href="tel:+918123627676" aria-label="Call emergency number">+91 81236 27676</a>
+    </div>
+
+    <!-- Header -->
     <header class="site-header" data-header>
-      <a class="brand" href="#home" aria-label="Aarambha home">
-        <img src="assets/images/logo.webp" alt="Aarambha Senior Care Physio Rehab">
-      </a>
-      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-      <nav class="main-nav" data-nav>
-        <a href="#services">Services</a>
-        <a href="#rehab">Rehab</a>
-        <a href="#facility">Facility</a>
-        <a href="#consultation">Consultation</a>
-        <a class="nav-call" href="tel:+919986382106">Call Now</a>
-      </nav>
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Aarambha — Home">
+          <img src="assets/images/logo.webp" alt="Aarambha Senior Care Physio Rehab" width="150" height="60">
+        </a>
+
+        <nav class="main-nav" data-nav aria-label="Main navigation">
+          <a href="index.html" class="active">Home</a>
+          <a href="about.html">About</a>
+          <div class="nav-dropdown">
+            <a href="services.html" class="nav-dropdown-trigger">
+              Services
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </a>
+            <div class="nav-dropdown-menu">
+              <a href="services-ortho.html">
+                <span class="dropdown-icon"><svg viewBox="0 0 24 24"><path d="M6 16V8M18 16V8M3 12h18M8 6h8M8 18h8"/></svg></span>
+                Ortho Care & Physio
+              </a>
+              <a href="services-neuro.html">
+                <span class="dropdown-icon"><svg viewBox="0 0 24 24"><path d="M9 4a4 4 0 0 0-4 4v8a4 4 0 0 0 4 4"/><path d="M15 4a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4"/></svg></span>
+                Neuro Rehabilitation
+              </a>
+              <a href="services-senior.html">
+                <span class="dropdown-icon"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-7-10.2A4.8 4.8 0 0 1 12 6.6a4.8 4.8 0 0 1 7 4.2C19 16.4 12 21 12 21Z"/></svg></span>
+                Senior Care
+              </a>
+              <a href="services-homecare.html">
+                <span class="dropdown-icon"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10.5V20h14v-9.5"/></svg></span>
+                Home Care Services
+              </a>
+            </div>
+          </div>
+          <a href="team.html">Team</a>
+          <a href="stories.html">Stories</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="header-phone" href="tel:+918123627676" aria-label="Call Aarambha">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+            +91 81236 27676
+          </a>
+          <a class="btn btn-primary btn-sm" href="appointment.html">Book Appointment</a>
+        </div>
+
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </header>
 
-    <main id="home">
-      <section class="hero section-band">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">Compassionate Care. Complete Recovery.</p>
-          <h1>
-            <span class="small-text">Senior Care | Physio | Rehab</span>
-            <span>Aarambha</span>
-          </h1>
-          <hr>
-          <p class="hero-lede">A comfortable senior care home and rehabilitation centre in JP Nagar, Bengaluru, supporting recovery, mobility and daily well-being with attentive clinical care.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#consultation">Schedule Consultation</a>
-            <a class="btn btn-secondary" href="https://wa.me/919986382106?text=Hello%20Aarambha%2C%20I%20would%20like%20to%20enquire%20about%20senior%20care%20and%20rehab%20services." target="_blank" rel="noopener">WhatsApp Enquiry</a>
-          </div>
-          <p class="trust-strip" aria-label="Care highlights">· 24/7 Nursing Care · Physiotherapy · Home Care</p>
-        </div>
-        <div class="hero-media reveal">
-          <img src="assets/images/building.jpeg" alt="Aarambha care centre building in JP Nagar Bengaluru">
-          <div class="hero-note">
-            <strong>JP Nagar 4th Phase</strong>
-            <span>Senior care, physio and rehab under one roof</span>
-          </div>
-        </div>
-      </section>
+    <!-- Main Content -->
+    <main id="main-content">
 
-      <section class="intro section-pad">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Range of Services</p>
-          <h2>Care designed around recovery, dignity and everyday comfort.</h2>
-        </div>
-        <div class="carousel-shell">
-          <div class="swipe-cue" aria-hidden="true">Swipe to explore</div>
-        <div class="service-grid carousel-track" id="services" tabindex="0" aria-label="Aarambha service cards">
-          <article class="service-card reveal" data-reveal-delay="0">
-            <span class="icon-pill" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-7-10.2A4.8 4.8 0 0 1 12 6.6a4.8 4.8 0 0 1 7 4.2C19 16.4 12 21 12 21Z"/><path d="M12 9v6M9 12h6"/></svg>
-            </span>
-            <h3>Senior Care Home</h3>
-            <p>Comfortable accommodations, meals, housekeeping and assistance with daily activities in a caring residential environment.</p>
-            <span class="card-arrow" aria-hidden="true">→</span>
-          </article>
-          <article class="service-card reveal" data-reveal-delay="100">
-            <span class="icon-pill" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 16c2.4-5.7 5.6-5.7 8 0s5.6 5.7 8 0"/><path d="M4 8h4M16 8h4M12 4v16"/></svg>
-            </span>
-            <h3>Rehabilitation & Physiotherapy</h3>
-            <p>Personalized therapy programs for strength, balance, mobility, stroke recovery, surgery recovery and pain management.</p>
-            <span class="card-arrow" aria-hidden="true">→</span>
-          </article>
-          <article class="service-card reveal" data-reveal-delay="200">
-            <span class="icon-pill" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 7v5l3 2"/><path d="M4.9 4.9A10 10 0 1 1 4 17.8"/><path d="M4 5v5h5"/></svg>
-            </span>
-            <h3>Nursing Care & Doctor Visits</h3>
-            <p>Continuous nursing support with coordinated doctor visits, medication assistance and diagnostics support.</p>
-            <span class="card-arrow" aria-hidden="true">→</span>
-          </article>
-          <article class="service-card reveal" data-reveal-delay="300">
-            <span class="icon-pill" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10.5V20h14v-9.5"/><path d="M9 20v-6h6v6"/></svg>
-            </span>
-            <h3>Home Care Services</h3>
-            <p>Professional care and support brought to your loved one's home, including nursing, daily assistance and recovery guidance.</p>
-            <span class="card-arrow" aria-hidden="true">→</span>
-          </article>
-        </div>
-        </div>
-      </section>
-
-      <section class="care-split section-pad">
-        <div class="care-image reveal">
-          <img src="assets/images/Common-room.jpeg" alt="Bright common care room with medical beds at Aarambha">
-        </div>
-        <div class="care-copy reveal">
-          <p class="eyebrow">Home Care Services</p>
-          <h2>Professional support for daily living and well-being.</h2>
-          <p>Families receive dependable care for elders who need companionship, daily activity support, nursing attention, meals, housekeeping and recovery monitoring.</p>
-          <ul class="check-list">
-            <li>Comfortable accommodations</li>
-            <li>24/7 nursing care</li>
-            <li>Assistance with daily activities</li>
-            <li>Meals and housekeeping</li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="rehab section-pad" id="rehab">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Ortho Care Physio & Neuro Rehab</p>
-          <h2>Focused rehabilitation for a stronger comeback.</h2>
-        </div>
-        <div class="carousel-shell">
-          <div class="swipe-cue" aria-hidden="true">Swipe care programs</div>
-        <div class="rehab-layout carousel-track" tabindex="0" aria-label="Rehabilitation program cards">
-          <article class="feature-card reveal" data-reveal-delay="0">
-            <img src="assets/images/equipments.jpeg" alt="Physiotherapy and rehabilitation equipment at Aarambha">
-            <div>
-              <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 16V8M18 16V8M3 12h18M8 6h8M8 18h8"/></svg></span>
-              <h3>Orthopaedic & Postoperative Rehabilitation</h3>
-              <p>Rebuild and recover with tailored plans after surgery, injury or reduced mobility.</p>
+      <!-- ═══ HERO ═══ -->
+      <section class="hero" aria-label="Welcome to Aarambha">
+        <div class="hero-inner">
+          <div class="hero-content reveal">
+            <p class="eyebrow">Compassionate Care. Complete Care. Recovery.</p>
+            <h1>Recovery Starts With <span>Compassionate Care</span></h1>
+            <p class="hero-subtitle">Bengaluru's trusted rehabilitation centre for seniors, ortho care, and neuro recovery. Personalized therapy programs in a warm, family-centered environment.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="appointment.html">Book a Consultation</a>
+              <a class="btn btn-secondary" href="services.html">Explore Services</a>
             </div>
-          </article>
-          <article class="feature-card pink reveal" data-reveal-delay="100">
-            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 3 5 14h7l-1 7 8-11h-7l1-7Z"/></svg></span>
-            <h3>Sports Injury Rehabilitation</h3>
-            <p>Structured rehab solutions for sports injuries, pain management and mobility strengthening.</p>
-            <ul class="mini-list">
-              <li>Stroke and surgery recovery</li>
-              <li>Mobility and strengthening</li>
-              <li>Pain management programs</li>
-            </ul>
-          </article>
-          <article class="feature-card blue reveal" data-reveal-delay="200">
-            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4a4 4 0 0 0-4 4v8a4 4 0 0 0 4 4"/><path d="M15 4a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4"/><path d="M9 8h6M9 12h6M9 16h6"/></svg></span>
-            <h3>Neuro Rehabilitation</h3>
-            <p>Expert treatment and personalized care for neurological conditions, helping improve function and quality of life.</p>
-          </article>
-          <article class="feature-card reveal" data-reveal-delay="300">
-            <img src="assets/images/Private-room.jpeg" alt="Private senior care room with comfortable beds">
-            <div>
-              <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 11V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v5"/><path d="M4 11h16v9H4z"/><path d="M8 11V8h8v3"/></svg></span>
-              <h3>Senior Care / Rehabilitation</h3>
-              <p>Therapeutic strategies to restore physical, cognitive and emotional functioning after illness, injury or surgery.</p>
+            <div class="trust-badges">
+              <div class="trust-badge">
+                <span class="trust-badge-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </span>
+                500+ Patients Recovered
+              </div>
+              <div class="trust-badge">
+                <span class="trust-badge-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>
+                </span>
+                Expert Therapists
+              </div>
+              <div class="trust-badge">
+                <span class="trust-badge-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </span>
+                24/7 Care
+              </div>
             </div>
-          </article>
-        </div>
-        </div>
-      </section>
+          </div>
 
-      <section class="facility section-pad" id="facility">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Our Facility</p>
-          <h2>A calm, well-equipped environment for residents and recovery guests.</h2>
-        </div>
-        <div class="carousel-shell">
-          <div class="swipe-cue" aria-hidden="true">Swipe facility photos</div>
-        <div class="gallery carousel-track" tabindex="0" aria-label="Facility photo cards">
-          <figure class="reveal" data-reveal-delay="0">
-            <img src="assets/images/Private-room.jpeg" alt="Private room at Aarambha">
-            <figcaption>Private and shared accommodation</figcaption>
-          </figure>
-          <figure class="reveal" data-reveal-delay="100">
-            <img src="assets/images/Common-room.jpeg" alt="Common care room at Aarambha">
-            <figcaption>Clean, accessible care rooms</figcaption>
-          </figure>
-          <figure class="reveal" data-reveal-delay="200">
-            <img src="assets/images/equipments.jpeg" alt="Physiotherapy centre equipment">
-            <figcaption>Physiotherapy and rehab equipment</figcaption>
-          </figure>
-        </div>
-        </div>
-      </section>
-
-      <section class="cta-band reveal">
-        <div>
-          <p class="eyebrow">Immediate Assistance</p>
-          <h2>Need senior care, post-surgery support or physiotherapy guidance?</h2>
-        </div>
-        <a class="btn btn-primary" href="tel:+919986382106">Call +91 99863 82106</a>
-      </section>
-
-      <section class="consultation section-pad" id="consultation">
-        <div class="contact-panel reveal">
-          <p class="eyebrow">Contact Information</p>
-          <h2>Visit or speak with Aarambha.</h2>
-          <address>
-            #407, 10th Main, 1st Cross, JP Nagar 4th Phase,<br>
-            Dollars Colony, Bengaluru - 560 078.
-          </address>
-          <div class="contact-links">
-            <a href="tel:+918123627676">+91 81236 27676</a>
-            <a href="tel:+917795268864">+91 77952 68864</a>
-            <a href="tel:+919986382106">+91 99863 82106</a>
-            <a href="tel:+918123628787">+91 81236 28787</a>
-            <a href="mailto:aarambhaseniorcare@gmail.com">aarambhaseniorcare@gmail.com</a>
-            <a href="https://www.aarambhacare.com" target="_blank" rel="noopener">www.aarambhacare.com</a>
+          <div class="hero-media reveal">
+            <div class="hero-image-grid">
+              <div class="img-main">
+                <img src="assets/images/building.jpeg" alt="Aarambha care centre building in JP Nagar, Bengaluru" loading="eager">
+              </div>
+              <div class="img-secondary">
+                <img src="assets/images/7.png" alt="Doctor providing compassionate care to elderly patient" loading="eager">
+              </div>
+              <div class="img-secondary">
+                <img src="assets/images/4.png" alt="Caring hands supporting elderly patient at Aarambha" loading="eager">
+              </div>
+            </div>
+            <div class="hero-glass-card">
+              <strong>JP Nagar 4th Phase, Bengaluru</strong>
+              <span>Senior care, physio and rehab under one roof</span>
+            </div>
           </div>
         </div>
-        <form class="consult-form reveal" data-consult-form>
-          <p class="eyebrow">Schedule Consultation</p>
-          <h2>Tell us what care you need.</h2>
-          <label>
-            Full name
-            <input name="name" type="text" autocomplete="name" required>
-          </label>
-          <label>
-            Phone number
-            <input name="phone" type="tel" autocomplete="tel" required>
-          </label>
-          <label>
-            Service needed
-            <select name="service" required>
-              <option value="">Select a service</option>
-              <option>Senior Care Home</option>
-              <option>Rehabilitation & Physiotherapy</option>
-              <option>Home Care Services</option>
-              <option>Nursing Care & Doctor Visits</option>
-              <option>Post-Surgery Care</option>
-              <option>Dementia & Palliative Care</option>
-            </select>
-          </label>
-          <label>
-            Message
-            <textarea name="message" rows="4" placeholder="Share the patient's condition, preferred timing or questions."></textarea>
-          </label>
-          <button class="btn btn-primary" type="submit">Send Enquiry on WhatsApp</button>
-          <p class="form-note">Your enquiry opens in WhatsApp for fast response from Aarambha.</p>
-        </form>
       </section>
+
+      <!-- ═══ STATS ═══ -->
+      <section class="stats-section section-pad" aria-label="Key statistics">
+        <div class="container">
+          <div class="stats-grid">
+            <div class="stat-item reveal">
+              <div class="stat-number" data-counter="500">0</div>
+              <div class="stat-label">Patients Treated</div>
+            </div>
+            <div class="stat-item reveal">
+              <div class="stat-number" data-counter="5">0</div>
+              <div class="stat-label">Years of Experience</div>
+            </div>
+            <div class="stat-item reveal">
+              <div class="stat-number" data-counter="25">0</div>
+              <div class="stat-label">Expert Staff</div>
+            </div>
+            <div class="stat-item reveal">
+              <div class="stat-number" data-counter="10">0</div>
+              <div class="stat-label">Services Offered</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ SERVICES OVERVIEW ═══ -->
+      <section class="section-pad" id="services-overview" aria-label="Our Services">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow">Range of Services</p>
+            <h2>Comprehensive Care Under One Roof</h2>
+            <p>From orthopaedic physiotherapy to neurological rehabilitation and compassionate senior care — we design recovery plans around your needs.</p>
+          </div>
+
+          <!-- CMS-powered services (hidden until Sanity loads) -->
+          <div class="services-grid" id="sanity-services-grid" style="display:none;"></div>
+          <!-- Static fallback -->
+          <div class="services-grid" id="services-fallback">
+            <div class="cms-empty-state">
+              <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg>
+              <p>Our services are being updated. Please visit the <a href="services.html">Services page</a> for details.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ WHY CHOOSE AARAMBHA ═══ -->
+      <section class="section-pad section-alt" aria-label="Why choose Aarambha">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow">Why Aarambha</p>
+            <h2>Why Families Trust Us</h2>
+            <p>Every recovery journey is unique. We bring together expert care, modern facilities, and genuine compassion to help your loved ones heal.</p>
+          </div>
+
+          <div class="why-item reveal">
+            <div class="why-image">
+              <img src="assets/images/equipments.jpeg" alt="State-of-art physiotherapy and rehabilitation equipment at Aarambha">
+            </div>
+            <div class="why-content">
+              <h3>Personalized Recovery Programs</h3>
+              <p>Every patient receives a customized treatment plan designed by our multidisciplinary team of doctors, physiotherapists, and caregivers.</p>
+              <div class="why-points">
+                <div class="why-point">
+                  <span class="why-point-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <div>
+                    <h4>Expert Multidisciplinary Team</h4>
+                    <p>Doctors, physiotherapists, and caregivers working together for your recovery.</p>
+                  </div>
+                </div>
+                <div class="why-point">
+                  <span class="why-point-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <div>
+                    <h4>State-of-Art Facility</h4>
+                    <p>Modern rehabilitation equipment in a comfortable, home-like setting.</p>
+                  </div>
+                </div>
+                <div class="why-point">
+                  <span class="why-point-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <div>
+                    <h4>Transparent Treatment Plans</h4>
+                    <p>Families are involved and informed at every step of the recovery journey.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="why-item reveal">
+            <div class="why-image">
+              <img src="assets/images/6.png" alt="Caring nurse with heart — compassionate care at Aarambha">
+            </div>
+            <div class="why-content">
+              <h3>Family-Centered Care Model</h3>
+              <p>We believe recovery happens best in a supportive, family-like environment. Our approach integrates families into the care plan so your loved one always feels connected and supported.</p>
+              <div class="why-points">
+                <div class="why-point">
+                  <span class="why-point-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <div>
+                    <h4>24/7 Nursing & Support</h4>
+                    <p>Round-the-clock professional care for complete peace of mind.</p>
+                  </div>
+                </div>
+                <div class="why-point">
+                  <span class="why-point-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <div>
+                    <h4>Regular Family Updates</h4>
+                    <p>Stay informed with progress reports and open communication channels.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ TESTIMONIALS ═══ -->
+      <section class="testimonials-section section-pad" aria-label="Patient testimonials">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow">Patient Stories</p>
+            <h2>What Our Patients Say</h2>
+            <p>Real stories of recovery, resilience, and renewed hope from families who trusted Aarambha.</p>
+          </div>
+
+          <div class="carousel-container reveal" data-carousel>
+            <!-- CMS-powered carousel (hidden until Sanity loads) -->
+            <div class="carousel-track" id="sanity-carousel-track" style="display:none;"></div>
+            <!-- Static fallback carousel track (shown when no CMS content) -->
+            <div class="carousel-track" id="carousel-fallback" data-carousel-track>
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <div class="cms-empty-state">
+                    <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    <p>Patient stories will appear here once added via the CMS.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-controls">
+              <button class="carousel-btn" data-carousel-prev aria-label="Previous testimonial">
+                <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+              </button>
+              <div class="carousel-dots" data-carousel-dots>
+                <button class="carousel-dot active" data-slide="0" aria-label="Show testimonial 1"></button>
+                <button class="carousel-dot" data-slide="1" aria-label="Show testimonial 2"></button>
+                <button class="carousel-dot" data-slide="2" aria-label="Show testimonial 3"></button>
+              </div>
+              <button class="carousel-btn" data-carousel-next aria-label="Next testimonial">
+                <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ BOOKING CTA BANNER ═══ -->
+      <section class="section-pad" aria-label="Book an appointment">
+        <div class="container">
+          <div class="cta-banner reveal">
+            <h2>Begin Your Recovery Journey Today</h2>
+            <p>Take the first step towards better health. Share your details and our care team will reach out within 24 hours.</p>
+            <form class="cta-inline-form" data-cta-form>
+              <input type="text" name="name" placeholder="Your Name" required aria-label="Your name">
+              <input type="tel" name="phone" placeholder="Phone Number" required aria-label="Phone number">
+              <select name="service" required aria-label="Select service">
+                <option value="">Select Service</option>
+                <option>Senior Care Home</option>
+                <option>Rehabilitation &amp; Physiotherapy</option>
+                <option>Neuro Rehabilitation</option>
+                <option>Home Care Services</option>
+                <option>Nursing Care &amp; Doctor Visits</option>
+                <option>Post-Surgery Care</option>
+              </select>
+              <button class="btn btn-white" type="submit">Send Enquiry</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ BLOG PREVIEW ═══ -->
+      <section class="section-pad section-alt" aria-label="Health resources and articles">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow">Health Resources</p>
+            <h2>Latest From Our Blog</h2>
+            <p>Expert insights, caregiving tips, and health resources to support your family's well-being.</p>
+          </div>
+
+          <!-- CMS-powered blog preview (hidden until Sanity loads) -->
+          <div class="blog-grid" id="sanity-blog-preview" style="display:none;"></div>
+          <!-- Static fallback (shown when no CMS content) -->
+          <div class="blog-grid" id="blog-preview-fallback">
+            <div class="cms-empty-state">
+              <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              <p>Blog posts will appear here once published via the CMS.</p>
+              <a class="btn btn-secondary btn-sm" href="blog.html">Visit Blog</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ LOCATION / MAP ═══ -->
+      <section class="section-pad map-section" id="location" aria-label="Our location">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow">Visit Us</p>
+            <h2>Find Aarambha</h2>
+          </div>
+
+          <div class="map-container reveal">
+            <div class="map-embed">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.8!2d77.585!3d12.905!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDU0JzE4LjAiTiA3N8KwMzUnMDYuMCJF!5e0!3m2!1sen!2sin!4v1"
+                allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                title="Aarambha location on Google Maps"></iframe>
+            </div>
+            <div class="map-info">
+              <h3>Aarambha Senior Care | Physio | Rehab</h3>
+              <address>
+                #407, 10th Main, 1st Cross,<br>
+                JP Nagar 4th Phase, Dollars Colony,<br>
+                Bengaluru — 560 078
+              </address>
+              <a class="btn btn-primary btn-sm" href="https://maps.google.com/?q=JP+Nagar+4th+Phase+Dollars+Colony+Bengaluru" target="_blank" rel="noopener noreferrer">
+                Get Directions
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <div class="transport-list">
+                <div class="transport-item">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="3" width="15" height="13" rx="2"/><polygon points="16 8 20 12 20 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                  Accessible by auto, cab, and bus from all parts of Bengaluru
+                </div>
+                <div class="transport-item">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                  Near JP Nagar Metro Station (Green Line)
+                </div>
+                <div class="transport-item">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/></svg>
+                  On-premises parking available
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
     </main>
 
+    <!-- Footer -->
     <footer class="site-footer">
-      <img src="assets/images/logo.webp" alt="Aarambha Senior Care Physio Rehab">
-      <p>Compassionate Care. Complete Recovery.</p>
-      <p>#407, 10th Main, 1st Cross, JP Nagar 4th Phase, Dollars Colony, Bengaluru - 560 078.</p>
-      <p style="font-size: 0.78rem; color: var(--muted);">© 2025 Aarambha Senior Care. All rights reserved.</p>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/images/logo.webp" alt="Aarambha Senior Care Physio Rehab" width="140" height="56">
+          <p>Compassionate Care. Complete Care. Recovery.</p>
+          <div class="footer-social">
+            <!-- PLACEHOLDER: Replace with Aarambha's real Facebook page URL -->
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Follow Aarambha on Facebook">
+              <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <!-- PLACEHOLDER: Replace with Aarambha's real Instagram URL -->
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Follow Aarambha on Instagram">
+              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <!-- PLACEHOLDER: Replace with Aarambha's real YouTube channel URL -->
+            <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Watch Aarambha on YouTube">
+              <svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <div class="footer-links">
+            <a href="services-ortho.html">Ortho Care & Physio</a>
+            <a href="services-neuro.html">Neuro Rehabilitation</a>
+            <a href="services-senior.html">Senior Care Home</a>
+            <a href="services-homecare.html">Home Care Services</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="team.html">Our Team</a>
+            <a href="stories.html">Patient Stories</a>
+            <a href="blog.html">Health Blog</a>
+            <a href="appointment.html">Book Appointment</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              #407, 10th Main, 1st Cross, JP Nagar 4th Phase, Dollars Colony, Bengaluru — 560 078
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+            <div>
+              <a href="tel:+918123627676">+91 81236 27676</a><br>
+              <a href="tel:+917795268864">+91 77952 68864</a>
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2Z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <div>
+              <a href="mailto:aarambhaseniorcare@gmail.com">aarambhaseniorcare@gmail.com</a>
+            </div>
+          </div>
+          <form class="footer-newsletter" aria-label="Newsletter signup">
+            <input type="email" placeholder="Your email" aria-label="Email for newsletter" required>
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <script>document.write(new Date().getFullYear())</script> Aarambha Senior Care. All rights reserved.</p>
+      </div>
     </footer>
 
-    <a class="whatsapp-float" href="https://wa.me/919986382106?text=Hello%20Aarambha%2C%20I%20would%20like%20to%20enquire%20about%20your%20care%20services." target="_blank" rel="noopener" aria-label="Chat with Aarambha on WhatsApp">
+    <!-- WhatsApp Float -->
+    <a class="whatsapp-float" href="https://wa.me/919986382106?text=Hello%20Aarambha%2C%20I%20would%20like%20to%20enquire%20about%20your%20care%20services." target="_blank" rel="noopener noreferrer" aria-label="Chat with Aarambha on WhatsApp">
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path d="M19.1 4.9A9.8 9.8 0 0 0 3.6 16.6L2.4 21.5l5-1.2A9.8 9.8 0 0 0 19.1 4.9Zm-7.3 14.2a7.2 7.2 0 0 1-3.7-1l-.3-.2-2.2.5.5-2.1-.2-.4a7.1 7.1 0 1 1 5.9 3.2Z"/>
         <path d="M15.8 13.6c-.2-.1-1.3-.7-1.5-.7s-.4-.1-.5.1l-.7.8c-.1.2-.3.2-.5.1a5.9 5.9 0 0 1-2.9-2.5c-.2-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.7-1.6c-.2-.4-.4-.3-.5-.3h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6a8.3 8.3 0 0 0 3.2 3.1c1.9.8 2.3.7 2.8.6.4-.1 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1l-.7-.4Z"/>
       </svg>
     </a>
 
+    <!-- Scroll to Top -->
+    <button class="scroll-top" data-scroll-top aria-label="Scroll to top">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <script src="sanity-client.js"></script>
     <script src="script.js"></script>
+    <script>
+      // Initialize Sanity CMS content on homepage
+      document.addEventListener('DOMContentLoaded', () => {
+        if (window.AarambhaCMS && window.AarambhaCMS.isSanityConfigured()) {
+          window.AarambhaCMS.initHomepage();
+        }
+      });
+    </script>
   </body>
 </html>

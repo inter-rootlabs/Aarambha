@@ -2624,14 +2624,16 @@ h4 {
     backdrop-filter: blur(20px);
     opacity: 0;
     pointer-events: none;
-    transform: translateX(100%);
-    transition: opacity 300ms ease, transform 300ms ease;
+    visibility: hidden;
+    transform: scale(0.98);
+    transition: opacity 300ms ease, transform 300ms ease, visibility 300ms ease;
   }
 
   .main-nav.is-open {
     opacity: 1;
     pointer-events: auto;
-    transform: translateX(0);
+    visibility: visible;
+    transform: scale(1);
   }
 
   .main-nav a {
